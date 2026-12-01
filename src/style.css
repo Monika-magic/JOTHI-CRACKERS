@@ -6326,3 +6326,119 @@ tbody tr:hover {
     visibility: hidden;
   }
 }
+
+/* =========================================================
+   LOCAL SEO CONTENT SECTION
+========================================================= */
+
+.local-seo-section {
+  position: relative;
+  z-index: 10;
+  padding: 100px 24px;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(8,5,9,.96),
+      rgba(12,7,12,.98)
+    );
+  border-top: 1px solid rgba(216,170,85,.12);
+  border-bottom: 1px solid rgba(216,170,85,.12);
+}
+
+.local-seo-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.local-seo-content h2 {
+  margin: 22px 0;
+  font-size: clamp(38px, 6vw, 64px);
+  line-height: 1.1;
+  color: #f4e8d0;
+}
+
+.local-seo-content h2 em {
+  color: #d7ad62;
+  font-style: normal;
+}
+
+.local-seo-content p {
+  max-width: 760px;
+  margin: 20px auto;
+  color: rgba(225,216,219,.72);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.local-seo-details {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 45px 0;
+}
+
+.local-seo-details div {
+  padding: 22px 28px;
+  min-width: 180px;
+  border: 1px solid rgba(216,170,85,.2);
+  border-radius: 14px;
+  background: rgba(255,255,255,.025);
+}
+
+.local-seo-label {
+  display: block;
+  margin-bottom: 10px;
+  color: #d7ad62;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.local-seo-details strong {
+  color: #f4e8d0;
+  font-size: 15px;
+}
+
+.local-seo-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 35px;
+}
+
+.local-seo-actions a {
+  text-decoration: none;
+}
+
+@media (max-width: 650px) {
+
+  .local-seo-section {
+    padding: 75px 20px;
+  }
+
+  .local-seo-content p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .local-seo-details {
+    gap: 12px;
+  }
+
+  .local-seo-details div {
+    min-width: 140px;
+    padding: 18px 14px;
+  }
+
+  .local-seo-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .local-seo-actions a {
+    text-align: center;
+  }
+}
