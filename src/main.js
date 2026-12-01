@@ -1653,6 +1653,108 @@ app.innerHTML = `
         </div>
 
       </section>
+      
+      <!-- LOCAL SEO CONTENT -->
+
+      <section class="local-seo-section" id="vellore-crackers">
+
+        <div class="local-seo-content">
+
+          <span class="section-label">
+            YOUR LOCAL CELEBRATION STORE
+          </span>
+
+          <h2>
+            Crackers Shop in
+            <em>Vellore</em>
+          </h2>
+
+          <p>
+            Looking for crackers in Vellore?
+            Jothi Crackers is a family-run retail
+            and wholesale crackers business located
+            in Jabrapet, Vellore, Tamil Nadu.
+            With more than 60 years of family legacy,
+            we bring a wide collection of crackers
+            for festivals, celebrations and special
+            occasions.
+          </p>
+
+          <p>
+            Visit our store at Vanjoor Jabrapet
+            Koot Road, Jabrapet, Vellore – 632006,
+            to explore our collection. Browse the
+            catalogue, enquire about products and
+            connect with us directly on WhatsApp.
+          </p>
+
+          <div class="local-seo-details">
+
+            <div>
+              <span class="local-seo-label">
+                LOCATION
+              </span>
+
+              <strong>
+                Jabrapet, Vellore
+              </strong>
+            </div>
+
+            <div>
+              <span class="local-seo-label">
+                BUSINESS
+              </span>
+
+              <strong>
+                Retail & Wholesale
+              </strong>
+            </div>
+
+            <div>
+              <span class="local-seo-label">
+                LEGACY
+              </span>
+
+              <strong>
+                60+ Years
+              </strong>
+            </div>
+
+          </div>
+
+          <div class="local-seo-actions">
+
+            <a
+              href="#products"
+              class="gold-button"
+            >
+              Explore Our Catalogue →
+            </a>
+
+            <a
+              href="https://wa.me/${WHATSAPP_NUMBER}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="outline-button"
+            >
+              Enquire on WhatsApp
+            </a>
+
+            <a
+              href="${MAPS_URL}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="outline-button"
+            >
+              Get Directions
+            </a>
+
+          </div>
+
+        </div>
+
+      </section>
+
 
       <!-- PRODUCTS -->
 
