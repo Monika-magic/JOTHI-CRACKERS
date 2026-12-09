@@ -1900,6 +1900,74 @@ app.innerHTML = `
 
     </main>
 
+    
+      <!-- FAQ SECTION -->
+
+      <section class="faq-section" id="faq">
+        <div class="faq-container">
+
+          <span class="section-label">GOT QUESTIONS?</span>
+
+          <h2>Frequently Asked <em>Questions</em></h2>
+
+          <p class="faq-intro">
+            Everything you need to know about buying crackers from Jothi Crackers in Vellore.
+          </p>
+
+          <div class="faq-list">
+
+            <details class="faq-item">
+              <summary>Where can I buy crackers in Vellore?</summary>
+              <p>
+                You can visit Jothi Crackers at Vanjoor Jabrapet Koot Road,
+                Jabrapet, Vellore – 632006. We offer retail and wholesale crackers.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Does Jothi Crackers offer wholesale crackers?</summary>
+              <p>
+                Yes. Jothi Crackers offers both retail and wholesale crackers.
+                Contact us on WhatsApp to enquire about availability and pricing.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Where is Jothi Crackers located?</summary>
+              <p>
+                Our shop is located at Vanjoor Jabrapet Koot Road,
+                Jabrapet, Vellore – 632006, Tamil Nadu.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>How can I order crackers through WhatsApp?</summary>
+              <p>
+                Browse our online catalogue, select the products you are interested
+                in and contact us through WhatsApp to enquire about your order.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Does Jothi Crackers offer budget-friendly and premium crackers?</summary>
+              <p>
+                Yes. We offer a range of crackers to suit different budgets,
+                from budget-friendly options to premium selections.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>How long has Jothi Crackers been in business?</summary>
+              <p>
+                Jothi Crackers has a family legacy of more than 60 years.
+              </p>
+            </details>
+
+          </div>
+        </div>
+      </section>
+
+    
     <!-- FOOTER -->
 
     <footer>
