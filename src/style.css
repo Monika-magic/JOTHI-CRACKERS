@@ -6442,3 +6442,132 @@ tbody tr:hover {
     text-align: center;
   }
 }
+
+/* =========================================================
+   FAQ SECTION — JOTHI CRACKERS
+========================================================= */
+
+.faq-section {
+  position: relative;
+  padding: 90px 24px;
+  background: linear-gradient(
+    180deg,
+    rgba(12, 7, 12, 0.98),
+    rgba(8, 5, 9, 0.98)
+  );
+  border-top: 1px solid rgba(216, 170, 85, 0.15);
+}
+
+.faq-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.faq-container h2 {
+  margin: 20px 0;
+  text-align: center;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.2;
+  color: #f4e8d0;
+}
+
+.faq-container h2 em {
+  color: #d7ad62;
+  font-style: normal;
+}
+
+.faq-intro {
+  max-width: 650px;
+  margin: 0 auto 40px;
+  text-align: center;
+  color: rgba(225, 216, 219, 0.72);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.faq-container .section-label {
+  display: block;
+  text-align: center;
+  color: #d7ad62;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-item {
+  border: 1px solid rgba(216, 170, 85, 0.2);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.025);
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+
+.faq-item:hover {
+  border-color: rgba(216, 170, 85, 0.55);
+}
+
+.faq-item summary {
+  position: relative;
+  padding: 22px 55px 22px 24px;
+  color: #f4e8d0;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #d7ad62;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item p {
+  margin: 0;
+  padding: 0 24px 22px;
+  color: rgba(225, 216, 219, 0.75);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .faq-section {
+    padding: 65px 18px;
+  }
+
+  .faq-item summary {
+    padding: 19px 48px 19px 18px;
+    font-size: 14px;
+  }
+
+  .faq-item summary::after {
+    right: 18px;
+  }
+
+  .faq-item p {
+    padding: 0 18px 19px;
+  }
+}
+
+
+
+
+
